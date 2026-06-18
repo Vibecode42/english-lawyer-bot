@@ -1,0 +1,26 @@
+# Секреты — НИКОГДА не публиковать
+.env
+*.key
+
+# Локальные настройки Claude Code
+.claude/
+
+# База данных
+*.db
+lawyer_bot.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Временные файлы
+_test_*.py
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

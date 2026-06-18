@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Lawyer — юридический английский A2–B1</title>
+    <meta name="description" content="Ежедневная практика юридического английского (A2–B1): контрактное право, законодательство РК. Словарь, грамматика, чтение, диктант, недельный тест.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <span class="logo">⚖️</span>
+            <div>
+                <div class="brand-title">English Lawyer</div>
+                <div class="brand-sub">A2–B1 · Контрактное право РК</div>
+            </div>
+        </div>
+        <nav class="nav">
+            <button class="nav-btn active" data-screen="home">Главная</button>
+            <button class="nav-btn" data-screen="lesson">Занятие</button>
+            <button class="nav-btn" data-screen="vocabulary">Словарь</button>
+            <button class="nav-btn" data-screen="progress">Прогресс</button>
+        </nav>
+    </header>
+
+    <div class="demo-banner">
+        🧪 Демо-версия на GitHub Pages — работает в браузере без установки.
+        AI-проверка свободных ответов и аудио доступны в полной версии.
+        <a href="https://github.com/Vibecode42/english-lawyer-bot" target="_blank" rel="noopener">Исходный код →</a>
+    </div>
+
+    <main class="container">
+        <!-- HOME -->
+        <section id="screen-home" class="screen active">
+            <div class="hero">
+                <h1>Юридический английский каждый день 👋</h1>
+                <p class="hero-sub">Практика для корпоративного юриста: контрактное право и законодательство РК. Одно занятие — около 30 минут.</p>
+                <div class="stat-row">
+                    <div class="stat-card"><div class="stat-val" id="stat-day">—</div><div class="stat-label">День цикла</div></div>
+                    <div class="stat-card"><div class="stat-val" id="stat-week">—</div><div class="stat-label">Неделя</div></div>
+                    <div class="stat-card"><div class="stat-val" id="stat-diff">—</div><div class="stat-label">Сложность</div></div>
+                </div>
+                <button class="btn btn-primary btn-lg" id="btn-start-lesson">▶ Начать занятие</button>
+                <div class="hero-note">Прогресс сохраняется в вашем браузере (localStorage).</div>
+            </div>
+
+            <div class="cards-grid">
+                <div class="feature-card"><span class="fc-ico">📝</span><h3>Проверка словаря</h3><p>Тест по словам прошлого дня</p></div>
+                <div class="feature-card"><span class="fc-ico">📚</span><h3>Словарь дня</h3><p>До 10 терминов контрактного права</p></div>
+                <div class="feature-card"><span class="fc-ico">📖</span><h3>Чтение</h3><p>Текст по законодательству РК + вопрос</p></div>
+                <div class="feature-card"><span class="fc-ico">✏️</span><h3>Грамматика</h3><p>Задание с эталонными ответами</p></div>
+                <div class="feature-card"><span class="fc-ico">🎙</span><h3>Диктант</h3><p>Воспроизведение фразы по памяти</p></div>
+                <div class="feature-card"><span class="fc-ico">🏆</span><h3>Тест на 6-й день</h3><p>10 вопросов + адаптация сложности</p></div>
+            </div>
+        </section>
+
+        <!-- LESSON -->
+        <section id="screen-lesson" class="screen">
+            <div id="lesson-empty" class="lesson-empty">
+                <p>Занятие ещё не начато.</p>
+                <button class="btn btn-primary" id="btn-start-lesson-2">▶ Начать занятие</button>
+            </div>
+            <div id="lesson-feed" class="feed"></div>
+            <div id="input-area" class="input-area hidden"></div>
+        </section>
+
+        <!-- VOCABULARY -->
+        <section id="screen-vocabulary" class="screen">
+            <h2 class="screen-title">📚 Словарь — недельный цикл</h2>
+            <div id="vocab-content"></div>
+        </section>
+
+        <!-- PROGRESS -->
+        <section id="screen-progress" class="screen">
+            <h2 class="screen-title">📊 Мой прогресс</h2>
+            <div id="progress-content"></div>
+        </section>
+    </main>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="content.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
